@@ -1,0 +1,139 @@
+{
+  "service": "checkout-service",
+  "interval": "5m",
+  "metrics": [
+    {
+      "timestamp": "2026-03-25T09:00:00Z",
+      "p99_latency_ms": 115,
+      "p50_latency_ms": 42,
+      "error_rate": 0.001,
+      "request_count": 1520,
+      "cpu_percent": 22,
+      "memory_percent": 38,
+      "db_connection_pool_active": 4,
+      "db_connection_pool_max": 20,
+      "db_connection_pool_queued": 0
+    },
+    {
+      "timestamp": "2026-03-25T09:05:00Z",
+      "p99_latency_ms": 118,
+      "p50_latency_ms": 44,
+      "error_rate": 0.001,
+      "request_count": 1485,
+      "cpu_percent": 24,
+      "memory_percent": 39,
+      "db_connection_pool_active": 5,
+      "db_connection_pool_max": 20,
+      "db_connection_pool_queued": 0
+    },
+    {
+      "timestamp": "2026-03-25T09:10:00Z",
+      "p99_latency_ms": 112,
+      "p50_latency_ms": 40,
+      "error_rate": 0.002,
+      "request_count": 1550,
+      "cpu_percent": 23,
+      "memory_percent": 38,
+      "db_connection_pool_active": 6,
+      "db_connection_pool_max": 20,
+      "db_connection_pool_queued": 0
+    },
+    {
+      "timestamp": "2026-03-25T09:15:00Z",
+      "p99_latency_ms": 120,
+      "p50_latency_ms": 45,
+      "error_rate": 0.001,
+      "request_count": 1510,
+      "cpu_percent": 25,
+      "memory_percent": 40,
+      "db_connection_pool_active": 5,
+      "db_connection_pool_max": 20,
+      "db_connection_pool_queued": 0
+    },
+    {
+      "timestamp": "2026-03-25T09:20:00Z",
+      "p99_latency_ms": 122,
+      "p50_latency_ms": 46,
+      "error_rate": 0.001,
+      "request_count": 1530,
+      "cpu_percent": 24,
+      "memory_percent": 39,
+      "db_connection_pool_active": 5,
+      "db_connection_pool_max": 20,
+      "db_connection_pool_queued": 0
+    },
+    {
+      "timestamp": "2026-03-25T09:25:00Z",
+      "p99_latency_ms": 119,
+      "p50_latency_ms": 43,
+      "error_rate": 0.001,
+      "request_count": 1545,
+      "cpu_percent": 23,
+      "memory_percent": 39,
+      "db_connection_pool_active": 4,
+      "db_connection_pool_max": 20,
+      "db_connection_pool_queued": 0
+    },
+    {
+      "timestamp": "2026-03-25T09:30:00Z",
+      "p99_latency_ms": 135,
+      "p50_latency_ms": 48,
+      "error_rate": 0.003,
+      "request_count": 1500,
+      "cpu_percent": 25,
+      "memory_percent": 40,
+      "db_connection_pool_active": 5,
+      "db_connection_pool_max": 5,
+      "db_connection_pool_queued": 0,
+      "_note": "Config deployed — pool max changed 20→5"
+    },
+    {
+      "timestamp": "2026-03-25T09:35:00Z",
+      "p99_latency_ms": 850,
+      "p50_latency_ms": 320,
+      "error_rate": 0.08,
+      "request_count": 1480,
+      "cpu_percent": 28,
+      "memory_percent": 41,
+      "db_connection_pool_active": 5,
+      "db_connection_pool_max": 5,
+      "db_connection_pool_queued": 8
+    },
+    {
+      "timestamp": "2026-03-25T09:40:00Z",
+      "p99_latency_ms": 1800,
+      "p50_latency_ms": 980,
+      "error_rate": 0.18,
+      "request_count": 1460,
+      "cpu_percent": 30,
+      "memory_percent": 42,
+      "db_connection_pool_active": 5,
+      "db_connection_pool_max": 5,
+      "db_connection_pool_queued": 14
+    },
+    {
+      "timestamp": "2026-03-25T09:45:00Z",
+      "p99_latency_ms": 2100,
+      "p50_latency_ms": 1450,
+      "error_rate": 0.35,
+      "request_count": 1420,
+      "cpu_percent": 32,
+      "memory_percent": 43,
+      "db_connection_pool_active": 5,
+      "db_connection_pool_max": 5,
+      "db_connection_pool_queued": 18
+    },
+    {
+      "timestamp": "2026-03-25T09:50:00Z",
+      "p99_latency_ms": 2350,
+      "p50_latency_ms": 1680,
+      "error_rate": 0.42,
+      "request_count": 1380,
+      "cpu_percent": 33,
+      "memory_percent": 43,
+      "db_connection_pool_active": 5,
+      "db_connection_pool_max": 5,
+      "db_connection_pool_queued": 22
+    }
+  ]
+}

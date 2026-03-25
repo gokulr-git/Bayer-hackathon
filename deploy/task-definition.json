@@ -1,0 +1,45 @@
+{
+  "family": "incident-commander-task",
+  "networkMode": "awsvpc",
+  "requiresCompatibilities": ["FARGATE"],
+  "cpu": "512",
+  "memory": "1024",
+  "executionRoleArn": "arn:aws:iam::ACCOUNT_ID:role/ecsIncidentCommanderExecRole",
+  "taskRoleArn": "arn:aws:iam::ACCOUNT_ID:role/ecsIncidentCommanderTaskRole",
+  "containerDefinitions": [
+    {
+      "name": "incident-commander",
+      "image": "ACCOUNT_ID.dkr.ecr.ap-south-1.amazonaws.com/incident-commander:latest",
+      "portMappings": [
+        {
+          "containerPort": 8000,
+          "protocol": "tcp"
+        }
+      ],
+      "environment": [
+        { "name": "AWS_REGION", "value": "ap-south-1" },
+        { "name": "BEDROCK_REGION", "value": "us-east-1" },
+        { "name": "BEDROCK_MODEL_ID", "value": "amazon.nova-lite-v1:0" },
+        { "name": "S3_BUCKET", "value": "incident-commander-reports" },
+        { "name": "ALERT_EMAIL", "value": "gokulramasubbu7@gmail.com" },
+        { "name": "DATA_SOURCE", "value": "local" },
+        { "name": "USE_MOCK_LLM", "value": "false" }
+      ],
+      "logConfiguration": {
+        "logDriver": "awslogs",
+        "options": {
+          "awslogs-group": "/ecs/incident-commander-task",
+          "awslogs-region": "ap-south-1",
+          "awslogs-stream-prefix": "ecs"
+        }
+      },
+      "healthCheck": {
+        "command": ["CMD-SHELL", "python -c \"import urllib.request; urllib.request.urlopen('http://localhost:8000/health')\" || exit 1"],
+        "interval": 30,
+        "timeout": 5,
+        "retries": 3,
+        "startPeriod": 15
+      }
+    }
+  ]
+}

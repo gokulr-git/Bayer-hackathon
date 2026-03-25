@@ -1,0 +1,168 @@
+{
+  "service": "checkout-service",
+  "time_window": "2026-03-25T09:20:00Z to 2026-03-25T09:50:00Z",
+  "logs": [
+    {
+      "timestamp": "2026-03-25T09:20:12Z",
+      "level": "INFO",
+      "message": "Order ORD-8812 processed successfully",
+      "service": "checkout-service",
+      "latency_ms": 95,
+      "trace_id": "tr-a1b2c3"
+    },
+    {
+      "timestamp": "2026-03-25T09:22:45Z",
+      "level": "INFO",
+      "message": "Payment authorized for ORD-8813",
+      "service": "checkout-service",
+      "latency_ms": 110,
+      "trace_id": "tr-d4e5f6"
+    },
+    {
+      "timestamp": "2026-03-25T09:25:03Z",
+      "level": "INFO",
+      "message": "Order ORD-8814 processed successfully",
+      "service": "checkout-service",
+      "latency_ms": 102,
+      "trace_id": "tr-g7h8i9"
+    },
+    {
+      "timestamp": "2026-03-25T09:28:18Z",
+      "level": "INFO",
+      "message": "Inventory reserved for ORD-8815",
+      "service": "checkout-service",
+      "latency_ms": 88,
+      "trace_id": "tr-j0k1l2"
+    },
+    {
+      "timestamp": "2026-03-25T09:32:01Z",
+      "level": "WARN",
+      "message": "Database connection pool near capacity: 5/5 connections in use",
+      "service": "checkout-service",
+      "component": "db-pool",
+      "trace_id": "tr-m3n4o5"
+    },
+    {
+      "timestamp": "2026-03-25T09:32:45Z",
+      "level": "WARN",
+      "message": "Slow query detected: checkout transaction took 1200ms",
+      "service": "checkout-service",
+      "latency_ms": 1200,
+      "component": "db-pool",
+      "trace_id": "tr-p6q7r8"
+    },
+    {
+      "timestamp": "2026-03-25T09:33:22Z",
+      "level": "WARN",
+      "message": "Database connection pool exhausted, request queued",
+      "service": "checkout-service",
+      "component": "db-pool",
+      "queue_depth": 3,
+      "trace_id": "tr-s9t0u1"
+    },
+    {
+      "timestamp": "2026-03-25T09:35:10Z",
+      "level": "ERROR",
+      "message": "Connection timeout after 5000ms waiting for available database connection",
+      "service": "checkout-service",
+      "error_code": "DB_CONN_TIMEOUT",
+      "component": "db-pool",
+      "timeout_ms": 5000,
+      "trace_id": "tr-v2w3x4"
+    },
+    {
+      "timestamp": "2026-03-25T09:36:02Z",
+      "level": "ERROR",
+      "message": "Failed to process order ORD-8820: database connection pool exhausted",
+      "service": "checkout-service",
+      "error_code": "DB_POOL_EXHAUSTED",
+      "latency_ms": 5012,
+      "trace_id": "tr-y5z6a7"
+    },
+    {
+      "timestamp": "2026-03-25T09:37:15Z",
+      "level": "ERROR",
+      "message": "Connection timeout after 5000ms waiting for available database connection",
+      "service": "checkout-service",
+      "error_code": "DB_CONN_TIMEOUT",
+      "component": "db-pool",
+      "timeout_ms": 5000,
+      "trace_id": "tr-b8c9d0"
+    },
+    {
+      "timestamp": "2026-03-25T09:38:30Z",
+      "level": "ERROR",
+      "message": "Checkout request failed for ORD-8823: all database connections in use",
+      "service": "checkout-service",
+      "error_code": "DB_POOL_EXHAUSTED",
+      "latency_ms": 5008,
+      "trace_id": "tr-e1f2g3"
+    },
+    {
+      "timestamp": "2026-03-25T09:39:45Z",
+      "level": "ERROR",
+      "message": "Connection timeout after 5000ms waiting for available database connection",
+      "service": "checkout-service",
+      "error_code": "DB_CONN_TIMEOUT",
+      "component": "db-pool",
+      "timeout_ms": 5000,
+      "trace_id": "tr-h4i5j6"
+    },
+    {
+      "timestamp": "2026-03-25T09:40:12Z",
+      "level": "ERROR",
+      "message": "Payment processing failed for ORD-8825: upstream timeout",
+      "service": "checkout-service",
+      "error_code": "DB_CONN_TIMEOUT",
+      "latency_ms": 5003,
+      "trace_id": "tr-k7l8m9"
+    },
+    {
+      "timestamp": "2026-03-25T09:42:08Z",
+      "level": "ERROR",
+      "message": "Database connection pool exhausted — 12 requests queued",
+      "service": "checkout-service",
+      "error_code": "DB_POOL_EXHAUSTED",
+      "component": "db-pool",
+      "queue_depth": 12,
+      "trace_id": "tr-n0o1p2"
+    },
+    {
+      "timestamp": "2026-03-25T09:43:55Z",
+      "level": "ERROR",
+      "message": "Bulk checkout failures: 8 orders failed in last 60 seconds",
+      "service": "checkout-service",
+      "error_code": "DB_POOL_EXHAUSTED",
+      "failed_orders": 8,
+      "trace_id": "tr-q3r4s5"
+    },
+    {
+      "timestamp": "2026-03-25T09:45:00Z",
+      "level": "CRITICAL",
+      "message": "ALERT: p99 latency at 2100ms — threshold 500ms breached",
+      "service": "checkout-service",
+      "latency_ms": 2100,
+      "error_code": "LATENCY_THRESHOLD_BREACH",
+      "trace_id": "tr-t6u7v8"
+    },
+    {
+      "timestamp": "2026-03-25T09:46:30Z",
+      "level": "ERROR",
+      "message": "Connection timeout after 5000ms waiting for available database connection",
+      "service": "checkout-service",
+      "error_code": "DB_CONN_TIMEOUT",
+      "component": "db-pool",
+      "timeout_ms": 5000,
+      "trace_id": "tr-w9x0y1"
+    },
+    {
+      "timestamp": "2026-03-25T09:48:10Z",
+      "level": "ERROR",
+      "message": "Checkout service degraded: 35% error rate in last 5 minutes",
+      "service": "checkout-service",
+      "error_code": "SERVICE_DEGRADED",
+      "error_rate": 0.35,
+      "trace_id": "tr-z2a3b4"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "service": "checkout-service",
+  "deployments": [
+    {
+      "deploy_id": "deploy-2026-03-20-001",
+      "timestamp": "2026-03-20T10:00:00Z",
+      "service": "checkout-service",
+      "type": "code",
+      "version": "v2.3.0",
+      "changes": [
+        "Added retry logic for payment gateway timeouts",
+        "Updated logging format to include trace_id"
+      ],
+      "status": "success",
+      "deployed_by": "ci-pipeline",
+      "change_ticket": "CHG-4498"
+    },
+    {
+      "deploy_id": "deploy-2026-03-22-001",
+      "timestamp": "2026-03-22T14:00:00Z",
+      "service": "checkout-service",
+      "type": "code",
+      "version": "v2.3.1",
+      "changes": [
+        "Bug fix: payment processing timeout edge case"
+      ],
+      "status": "success",
+      "deployed_by": "ci-pipeline",
+      "change_ticket": "CHG-4510"
+    },
+    {
+      "deploy_id": "deploy-2026-03-25-001",
+      "timestamp": "2026-03-25T09:30:00Z",
+      "service": "checkout-service",
+      "type": "config",
+      "version": "config-v45",
+      "changes": [
+        "Updated database connection pool configuration",
+        "Changed DB_MAX_POOL_SIZE from 20 to 5",
+        "Changed DB_CONNECTION_TIMEOUT from 30000ms to 5000ms"
+      ],
+      "config_diff": {
+        "DB_MAX_POOL_SIZE": { "old": 20, "new": 5 },
+        "DB_CONNECTION_TIMEOUT": { "old": 30000, "new": 5000 },
+        "DB_IDLE_TIMEOUT": { "old": 600000, "new": 600000 }
+      },
+      "status": "success",
+      "deployed_by": "ops-team",
+      "change_ticket": "CHG-4521",
+      "rollback_version": "config-v44"
+    }
+  ]
+}
